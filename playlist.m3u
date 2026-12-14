@@ -1,10 +1,14 @@
-
 #EXTM3U
 
-#EXTINF:-1 tvg-id="CHANNEL1" tvg-name="24 NEWS" group-title="NEWS",NEWS Channel
+#EXTINF:-1 tvg-id="channel1" tvg-name="Demo Channel" group-title="Entertainment",Demo Channel
 https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
 
-#EXTINF:-1 tvg-id="CHANNEL2" tvg-name="AMRITHA" group-title="ENTERTAIMENT",ENTERTAIMENT Channel
+#EXTINF:-1 tvg-id="channel2" tvg-name="Demo News" group-title="News",Demo News
 https://ddash74r36xqp.cloudfront.net/master.m3u8
 
+#EXTINF:-1 tvg-id="channel3" tvg-name="Demo Sports" group-title="Sports",Demo Sports
+https://b-tr1.planetcast.in/asianet/master.m3u8
 
+
+#EXTINF:-1 tvg-id="channel4" tvg-name="Demo Sports" group-title="Sports",Demo Sports
+https://amg13737-amg13737c1-amgplt0016.playout.now3.amagi.tv/playlist/amg13737-amg13737c1-amgplt0016/playlist.m3u8
